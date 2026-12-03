@@ -203,7 +203,7 @@
       .bloque-texto-g__texto.p-4
         p.mb-0 La corrección no sustituye la acción correctiva. Repetir un aviso puede permitir atender una necesidad inmediata, pero deja pendiente la condición que dificultó su recepción o confirmación.<br>Las acciones requieren responsables, plazos, evidencias de ejecución y comprobación de su eficacia. En el marco del SG-SST, estos elementos se relacionan con las disposiciones sobre acciones preventivas, correctivas y mejora continua del Decreto 1072 de 2015.
     
-    .row.mb-4.justify-content-center.align-items-center
+    .row.mb-5.justify-content-center.align-items-center
       .col-lg-10
         TabsC.color-primario.mb-0
           .py-3.py-md-4.px-5(titulo="Responsables y plazos")
@@ -225,15 +225,23 @@
                 figure
                   img(src='@/assets/curso/tema3/img16.png', alt='', style="max-width: 150px").mx-auto
 
-          .py-3.py-md-4.px-5(titulo="Continuación del caso")
-            .row.justify-content-center.align-items-center.mb-0
-              .col-lg-9.mb-4.mb-lg-0
-                p.mb-3 En esta continuación ficticia, la institución precisa las funciones de recepción y confirmación, establece un reemplazo y comunica el ajuste al equipo.
-                p.mb-3 Posteriormente realiza dos pruebas controladas. En ambas, los avisos reciben confirmación en el primer intento. Para estas nuevas pruebas se había definido previamente ese resultado como criterio de comprobación.
-                p.mb-0 La evidencia es favorable para las condiciones ensayadas. Sin embargo, dos pruebas no permiten asegurar el funcionamiento en todos los escenarios. La institución mantiene el seguimiento y revisa la medida cuando cambian responsables, canales o condiciones de operación.
-              .col-lg-3.col-md-8
-                figure
-                  img(src='@/assets/curso/tema3/img17.png', alt='', style="max-width: 150px").mx-auto
+    
+
+
+    .container
+      .titulo-con-imagen.mb-5(data-aos="fade-right")
+        .titulo-con-imagen__fondo
+          img.titulo-con-imagen__imagen(src="@/assets/curso/icono-subtitulo.svg")
+          h3.titulo-con-imagen__texto Continuación del caso
+          
+
+    .row.align-items-center.mb-4
+      .col-lg-auto
+        img.d-none.d-lg-flex(src="@/assets/curso/tema3/img17.png", style="max-width: 90px").mx-auto
+      .col-lg
+        p.mb-0 En esta continuación ficticia, la institución precisa las funciones de recepción y confirmación, establece un reemplazo y comunica el ajuste al equipo.
+        p.mb-0 Posteriormente realiza dos pruebas controladas. En ambas, los avisos reciben confirmación en el primer intento. Para estas nuevas pruebas se había definido previamente ese resultado como criterio de comprobación.
+        p.mb-0 La evidencia es favorable para las condiciones ensayadas. Sin embargo, dos pruebas no permiten asegurar el funcionamiento en todos los escenarios. La institución mantiene el seguimiento y revisa la medida cuando cambian responsables, canales o condiciones de operación.
 
     .bg-full-width.bg-fondo-1
       separador
@@ -254,10 +262,8 @@
             img(src="@/assets/curso/tema3/img19.png", data-aos="zoom-in", alt="")
         .col-lg-8.order-2.order-lg-2.col-md-12.mb-0.mb-lg-0
           LineaTiempoD.color-primario
-            .row(numero="1" titulo="Reconocer la situación")
             .row(numero="1" titulo="Contexto y alcance")
               .col-12
-                p.mb-0 Se 
                 p.mb-0 Identifica el escenario evaluado, el propósito, el periodo y las condiciones de la revisión. Distingue si la información procede de una simulación, una prueba o una situación real.
 
             .row(numero="2" titulo="Criterios y evidencias")
@@ -345,7 +351,7 @@
                 img(src="@/assets/curso/tema2/img28.png", data-aos="fade-right").w-md-50.mx-md-auto.ml-25
             .col-lg-6.order-1.order-lg-2.p-4.p-lg-4
               h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              p(data-aos="fade-left").mb-4 Lo invitamos a consultar el siguiente pódcast: 
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Evaluar para fortalecer la protección"
                 tiempo

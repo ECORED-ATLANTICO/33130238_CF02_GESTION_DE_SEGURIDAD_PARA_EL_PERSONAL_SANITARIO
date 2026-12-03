@@ -57,7 +57,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relacionas los cambios del contexto con una nueva valoración y con la comprobación de las medidas antes de decidir.',
+            'Relacionas los cambios del contexto con una nueva valoración y con la comprobación de las medidas antes de decidir.',
           mensaje_incorrecto:
             'Revisa la información actual: necesitas valorar el efecto de los cambios y comprobar las medidas antes de mantener, ajustar o reprogramar la actividad.',
         },
@@ -129,7 +129,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Compruebas el funcionamiento del recurso y la recepción del apoyo, en lugar de limitarte a su existencia documental.',
+            'Compruebas el funcionamiento del recurso y la recepción del apoyo, en lugar de limitarte a su existencia documental.',
           mensaje_incorrecto:
             'Distingue lo previsto de lo comprobado: necesitas probar el canal y verificar que exista un responsable disponible para recibir las alertas.',
         },
@@ -203,7 +203,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Vinculas la adaptación con una responsabilidad conocida, un reemplazo disponible y una comprobación de funcionamiento.',
+            'Vinculas la adaptación con una responsabilidad conocida, un reemplazo disponible y una comprobación de funcionamiento.',
           mensaje_incorrecto:
             'Revisa la adaptación del plan: cambiar el documento no basta. Necesitas comunicar las funciones y verificar la disponibilidad del apoyo.',
         },
@@ -273,7 +273,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Distingues el envío del aviso de su recepción confirmada. La coordinación necesita comprobarse mediante los mecanismos previstos.',
+            'Distingues el envío del aviso de su recepción confirmada. La coordinación necesita comprobarse mediante los mecanismos previstos.',
           mensaje_incorrecto:
             'Revisa la comunicación: enviar un mensaje no demuestra que haya sido recibido. Necesitas aplicar la confirmación o la alternativa prevista, manteniendo la protección.',
         },
@@ -346,7 +346,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Diferencias las condiciones ficticias de las reales. El resultado de una simulación no resuelve una amenaza del territorio.',
+            'Diferencias las condiciones ficticias de las reales. El resultado de una simulación no resuelve una amenaza del territorio.',
           mensaje_incorrecto:
             'Revisa el alcance del ejercicio: comprobar una respuesta simulada no demuestra seguridad de acceso. Necesitas información actualizada sobre las condiciones reales.',
         },
@@ -414,7 +414,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Ubicas en Planear la definición de medidas, recursos, responsabilidades y criterios previos a su comprobación.',
+            'Ubicas en Planear la definición de medidas, recursos, responsabilidades y criterios previos a su comprobación.',
           mensaje_incorrecto:
             'Revisa el PHVA: definir lo esperado antes de la ejecución corresponde a Planear. Todavía no has comprobado resultados de la medida.',
         },
@@ -480,7 +480,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Identificas Verificar como el contraste entre evidencias y criterios para reconocer resultados y diferencias.',
+            'Identificas Verificar como el contraste entre evidencias y criterios para reconocer resultados y diferencias.',
           mensaje_incorrecto:
             'Revisa el propósito: cuando comparas lo observado con lo esperado desarrollas Verificar, aunque la prueba se haya ejecutado previamente.',
         },
@@ -552,7 +552,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relacionas hechos observados con la revisión de funciones y evitas atribuir causas personales sin evidencia.',
+            'Relacionas hechos observados con la revisión de funciones y evitas atribuir causas personales sin evidencia.',
           mensaje_incorrecto:
             'Sustenta el hallazgo con registros y criterios. El resultado final no elimina la dificultad, y las causas necesitan contrastarse con evidencia.',
         },
@@ -622,7 +622,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoces una intervención sobre una causa potencial antes de que produzca una dificultad en ese equipo.',
+            'Reconoces una intervención sobre una causa potencial antes de que produzca una dificultad en ese equipo.',
           mensaje_incorrecto:
             'Distingue lo ocurrido de lo potencial: si intervienes anticipadamente una causa que aún no produjo la dificultad, desarrollas una acción preventiva.',
         },
@@ -692,7 +692,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Interpretas el resultado junto con sus límites. La evidencia favorece el ajuste probado, pero requiere seguimiento ante cambios.',
+            'Interpretas el resultado junto con sus límites. La evidencia favorece el ajuste probado, pero requiere seguimiento ante cambios.',
           mensaje_incorrecto:
             'Revisa el alcance: dos pruebas no demuestran funcionamiento en todos los escenarios ni resuelven otras amenazas. Necesitas mantener el seguimiento.',
         },

@@ -268,7 +268,7 @@
     .container
       .row.align-items-center.bg-color-02.mb-4.p-3.br-15
         .col-lg-12
-          p.mb-0.text-center El siguiente caso ficticio muestra cómo se relacionan las herramientas con decisiones y acciones verificables.
+          p.mb-0.text-center El siguiente caso ficticio evidencia cómo se relacionan las herramientas con decisiones y acciones verificables.
 
 
     .row.mb-5.justify-content-center.align-items-center
@@ -320,38 +320,10 @@
                 figure
                   img(src='@/assets/curso/tema1/img22.png', alt='', style="max-width: 150px").mx-auto
 
-
-          .py-3.py-md-4.px-5(titulo="Prioridad de intervención")
-            .row.justify-content-center.align-items-center.mb-0
-              .col-lg-9.mb-4.mb-lg-0
-                p.mb-3 Según el método didáctico, corresponde intervención previa: la actividad está programada y existen condiciones relevantes pendientes de fortalecimiento.
-                p.mb-0 La prioridad conduce a verificar las condiciones antes de decidir sobre el desplazamiento. No equivale a una autorización para iniciar la jornada.
-              .col-lg-3.col-md-8
-                figure
-                  img(src='@/assets/curso/tema1/img20.png', alt='', style="max-width: 150px").mx-auto
-
-          .py-3.py-md-4.px-5(titulo="Medidas y comprobación")
-            .row.justify-content-center.align-items-center.mb-0
-              .col-lg-9.mb-4.mb-lg-0
-                p.mb-3 La coordinación actualiza la información sobre la restricción y confirma quién recibirá las alertas. El equipo prueba el canal principal y la alternativa disponible, y registra los resultados.
-                p.mb-0 Durante la prueba se comprueba que el canal principal presenta fallas. El medio alternativo permite establecer contacto y el responsable confirma la recepción del aviso. Este resultado demuestra una capacidad disponible, pero no resuelve la amenaza relacionada con el acceso.
-              .col-lg-3.col-md-8
-                figure
-                  img(src='@/assets/curso/tema1/img21.png', alt='', style="max-width: 150px").mx-auto
-
-          .py-3.py-md-4.px-5(titulo="Decisión y seguimiento")
-            .row.justify-content-center.align-items-center.mb-0
-              .col-lg-9.mb-4.mb-lg-0
-                p.mb-3 La restricción de paso permanece confirmada. Ante la ausencia de condiciones suficientes para el desplazamiento previsto, la coordinación decide aplazar la jornada y gestionar su reprogramación.
-                p.mb-0 Se documentan la decisión, los responsables y las condiciones que deben revisarse antes de definir una nueva fecha. La disponibilidad de comunicación se conserva como un avance comprobado, mientras que la condición de acceso permanece pendiente.
-              .col-lg-3.col-md-8
-                figure
-                  img(src='@/assets/curso/tema1/img22.png', alt='', style="max-width: 150px").mx-auto
-
     .container
       .row.align-items-center.bg-color-07.mb-3.p-3.br-15
         .col-lg-12
-          p.mb-0.text-center El caso muestra que aplicar herramientas implica relacionar información, medidas y resultados. Una mejora en una capacidad no elimina por sí sola las demás condiciones de riesgo. Esta información será el punto de partida para estudiar la implementación y adaptación del plan de contingencia.
+          p.mb-0.text-center El caso describe que aplicar herramientas implica relacionar información, medidas y resultados. Una mejora en una capacidad no elimina por sí sola las demás condiciones de riesgo. Esta información será el punto de partida para estudiar la implementación y adaptación del plan de contingencia.
 </template>
 
 <script>

@@ -180,7 +180,7 @@
                 td Revisar si los apoyos funcionan y si las condiciones permiten mantener, ajustar o suspender una actividad.
   
     p.mb-1 La articulación exige correspondencia entre el hallazgo y la acción. Una medida general, como recordar la importancia de comunicarse, resulta insuficiente si la dificultad consiste en que nadie tiene asignada la recepción de las alertas.
-    p.mb-5 También es necesario diferenciar las acciones de protección de los registros posteriores. Documentar una amenaza aporta información para el seguimiento, pero no sustituye la respuesta que exige la  situación.
+    p.mb-5 También es necesario diferenciar las acciones de protección de los registros posteriores. Documentar una amenaza aporta información para el seguimiento, pero no sustituye la respuesta que exige la situación.
 
   
   
@@ -196,7 +196,7 @@
         figure
           img(src="@/assets/curso/tema2/img11.png", data-aos="zoom-in").mx-auto
       .col-lg-7.order-2.order-lg-2.mb-0.mb-lg-0
-        p.mb-3 Después del aplazamiento de la jornada, la coordinación mantiene el seguimiento de la restricción de acceso y organiza una prueba del mecanismo de apoyo. <br> La prueba confirma que el responsable recibe el aviso mediante el canal alternativo. Sin embargo, el canal principal continúa presentando fallas. El resultado permite actualizar las capacidades disponibles y reconocer un aspecto pendiente de intervención.
+        p.mb-3 Después del aplazamiento de la jornada, la coordinación mantiene el seguimiento de la restricción de acceso y organiza una prueba del mecanismo de apoyo.<br>La prueba confirma que el responsable recibe el aviso mediante el canal alternativo. Sin embargo, el canal principal continúa presentando fallas. El resultado permite actualizar las capacidades disponibles y reconocer un aspecto pendiente de intervención.
 
         .container
           .row.align-items-center.bg-color-02.mb-3.p-3.br-15
@@ -333,11 +333,11 @@
         figure
           img(src="@/assets/curso/tema2/img19.png", data-aos="zoom-in").mx-auto
       .col-lg-7.order-2.order-lg-2.mb-0.mb-lg-0
-        p.mb-3.mb-lg-2 En este caso ficticio, el equipo reconoce el anuncio de agresión, prioriza la protección y utiliza el canal alternativo. El aviso llega a la coordinación, pero su recepción se confirma únicamente después de un segundo intento. <br>La revisión muestra que no estaba definido quién debía confirmar la recepción cuando el responsable principal atendía otra comunicación. Este hallazgo señala una condición organizacional que requiere análisis.
+        p.mb-3.mb-lg-2 En este caso ficticio, el equipo reconoce el anuncio de agresión, prioriza la protección y utiliza el canal alternativo. El aviso llega a la coordinación, pero su recepción se confirma únicamente después de un segundo intento. <br>La revisión señala que no estaba definido quién debía confirmar la recepción cuando el responsable principal atendía otra comunicación. Este hallazgo señala una condición organizacional que requiere análisis.
         .container
           .row.align-items-center.bg-color-02.mb-0.p-3.br-15
             .col-lg-12
-              p.mb-0 La simulación aporta así información para evaluar el plan: permite contrastar las responsabilidades previstas con las actuaciones observadas y reconocer qué ajustes deben implementarse y comprobarse. Este proceso se desarrolla en el siguiente capítulo.
+              p.mb-0 La simulación aporta así información para evaluar el plan: permite contrastar las responsabilidades previstas con las actuaciones identificadas y reconocer qué ajustes deben implementarse y comprobarse. Este proceso se desarrolla en el siguiente capítulo.
     
     .row.mb-lg-5.mb-4.justify-content-center
       .col-lg-7.col-md-12.mb-0.mb-lg-0.order-2.order-lg-2
@@ -348,7 +348,7 @@
                 img(src="@/assets/curso/tema2/img28.png", data-aos="fade-right").w-md-50.mx-md-auto.ml-25
             .col-lg-6.order-1.order-lg-2.p-4.p-lg-4
               h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              p(data-aos="fade-left").mb-4 Lo invitamos a consultar el siguiente pódcast: 
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Del análisis a la respuesta"
                 tiempo
@@ -359,7 +359,7 @@
         .container.h-100
           .row.align-content-center.bg-color-c1.mb-0.p-3.br-15.h-100
             .col-lg-12
-              p.mb-2 El podcast “Del análisis a la respuesta” expone el caso de la jornada extramural y explica cómo se relacionan la valoración del riesgo, las medidas de protección y la coordinación institucional.
+              p.mb-2 El pódcast “Del análisis a la respuesta” expone el caso de la jornada extramural y explica cómo se relacionan la valoración del riesgo, las medidas de protección y la coordinación institucional.
               p.mb-0 Consulte este recurso para reconocer por qué comprobar un apoyo no resuelve todas las condiciones de riesgo y cómo una simulación permite identificar dificultades antes de una nueva actividad. 
 </template>
 

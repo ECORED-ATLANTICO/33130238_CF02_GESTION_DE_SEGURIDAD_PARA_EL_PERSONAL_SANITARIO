@@ -159,7 +159,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/material.zip',
+        download: 'downloads/33130238_CF02_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -283,7 +283,7 @@ export default {
   referencias: [
     {
       referencia:
-        'Comité Internacional de la Cruz Roja. (s. f.). Protección de la asistencia de salud. Recuperado el 9 de noviembre de 2026, de https://www.icrc.org/es/law-and-policy/protection-health-care',
+        'Comité Internacional de la Cruz Roja. (s. f.). Protección de la asistencia de salud. Recuperado el 9 de noviembre de 2026',
       link: 'https://www.icrc.org/es/law-and-policy/protection-health-care',
     },
     {
@@ -303,7 +303,7 @@ export default {
     },
     {
       referencia:
-        'International Organization for Standardization. (2018). Risk management—Guidelines (ISO Standard No. 31000:2018).',
+        '<em>International Organization for Standardization</em>. (2018). <em>Risk management—Guidelines</em> (ISO <em>Standard</em> No. 31000:2018).',
       link: 'https://www.iso.org/standard/31000',
     },
     {
@@ -323,7 +323,7 @@ export default {
     },
     {
       referencia:
-        'Organización Internacional del Trabajo, Consejo Internacional de Enfermeras, Organización Mundial de la Salud, & Internacional de Servicios Públicos. (2005). Framework guidelines for addressing workplace violence in the health sector: The training manual. International Labour Office.',
+        'Organización Internacional del Trabajo, Consejo Internacional de Enfermeras, Organización Mundial de la Salud, & Internacional de Servicios Públicos. (2005). <em>Framework guidelines for addressing workplace violence in the health sector: The training manual</em>. <em>International Labour Office</em>.',
       link: 'https://www.ilo.org/resource/training-material/framework-guidelines-addressing-workplace-violence-health-sector-training',
     },
   ],
@@ -348,6 +348,11 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
+          nombre: 'Paola Andrea Elejalde Vidal',
+          cargo: 'Instructora CSS',
+          centro: 'Regional Antioquia Centro de Servicios de Salud',
+        },
+        {
           nombre: 'María Fernanda Morales Angulo',
           cargo: 'Evaluadora instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
@@ -358,8 +363,8 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Carmen Alicia Martínez Torres',
-          cargo: 'Diseñadora de contenidos digitales',
+          nombre: 'Andrés Felipe Herrera Roldan',
+          cargo: 'Diseñador de contenidos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -393,13 +398,13 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Luis Gabriel Urueta',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
+          nombre: 'Laura Daniela Burgos Rueda',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Validadora y vinculadora de recursos educativos digitales',
+          nombre: 'Gabriel Urueta',
+          cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],

@@ -283,7 +283,7 @@ export default {
   referencias: [
     {
       referencia:
-        'Comité Internacional de la Cruz Roja. (s. f.). Protección de la asistencia de salud. Recuperado el 9 de noviembre de 2026',
+        'Comité Internacional de la Cruz Roja. (s. f.). Protección de la asistencia de salud. Recuperado el 9 de noviembre de 2026.',
       link: 'https://www.icrc.org/es/law-and-policy/protection-health-care',
     },
     {
@@ -350,7 +350,7 @@ export default {
         {
           nombre: 'Paola Andrea Elejalde Vidal',
           cargo: 'Instructora CSS',
-          centro: 'Regional Antioquia Centro de Servicios de Salud',
+          centro: 'Centro de Servicios de Salud - Regional Antioquia',
         },
         {
           nombre: 'María Fernanda Morales Angulo',
@@ -403,7 +403,7 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Gabriel Urueta',
+          nombre: 'Luis Gabriel Urueta',
           cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },

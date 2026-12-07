@@ -362,7 +362,7 @@
         .container.h-100
           .row.align-content-center.bg-color-c1.mb-0.p-3.br-15.h-100
             .col-lg-12
-              p.mb-2 El podcast “Evaluar para fortalecer la protección” aborda los resultados de la simulación y explica cómo convertirlos en acciones y comprobaciones posteriores.
+              p.mb-2 El pódcast “Evaluar para fortalecer la protección” aborda los resultados de la simulación y explica cómo convertirlos en acciones y comprobaciones posteriores.
               p.mb-0 Consulta el recurso para reconocer la diferencia entre corregir una situación e intervenir su causa, y comprender cómo el seguimiento permite sustentar las decisiones sobre el plan.
 
 </template>

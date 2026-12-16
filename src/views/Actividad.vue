@@ -57,9 +57,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Relacionas los cambios del contexto con una nueva valoración y con la comprobación de las medidas antes de decidir.',
+            '¡Correcto! Relacione los cambios del contexto con una nueva valoración y con la comprobación de las medidas antes de decidir.',
           mensaje_incorrecto:
-            'Revisa la información actual: necesitas valorar el efecto de los cambios y comprobar las medidas antes de mantener, ajustar o reprogramar la actividad.',
+            'Revise la información actual: necesita valorar el efecto de los cambios y comprobar las medidas antes de mantener, ajustar o reprogramar la actividad.',
         },
         {
           id: 2,
@@ -94,9 +94,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Distingues una capacidad fortalecida de una amenaza que permanece. La decisión necesita considerar el conjunto de condiciones.',
+            '¡Muy bien! Distingue una capacidad fortalecida de una amenaza que permanece. La decisión necesita considerar el conjunto de condiciones.',
           mensaje_incorrecto:
-            'Revisa el alcance de la prueba: disponer de comunicación no resuelve la restricción de acceso ni autoriza automáticamente el desplazamiento.',
+            'Revise el alcance de la prueba: disponer de comunicación no resuelve la restricción de acceso ni autoriza automáticamente el desplazamiento.',
         },
         {
           id: 3,
@@ -129,9 +129,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Compruebas el funcionamiento del recurso y la recepción del apoyo, en lugar de limitarte a su existencia documental.',
+            '¡Correcto! Compruebe el funcionamiento del recurso y la recepción del apoyo, en lugar de limitarse a su existencia documental.',
           mensaje_incorrecto:
-            'Distingue lo previsto de lo comprobado: necesitas probar el canal y verificar que exista un responsable disponible para recibir las alertas.',
+            'Distingue lo previsto de lo comprobado: necesita probar el canal y verificar que exista un responsable disponible para recibir las alertas.',
         },
         {
           id: 4,
@@ -166,9 +166,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Priorizas la protección y el apoyo oportuno. El diligenciamiento de instrumentos no debe retrasar la respuesta ante peligro inmediato.',
+            '¡Muy bien! Priorice la protección y el apoyo oportuno. El diligenciamiento de instrumentos no debe retrasar la respuesta ante peligro inmediato.',
           mensaje_incorrecto:
-            'Revisa la prioridad: ante peligro inmediato necesitas protección y apoyo. La matriz, los registros o la conversación no deben retrasar esas acciones.',
+            'Revise la prioridad: ante peligro inmediato necesita protección y apoyo. La matriz, los registros o la conversación no deben retrasar esas acciones.',
         },
         {
           id: 5,
@@ -203,9 +203,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Vinculas la adaptación con una responsabilidad conocida, un reemplazo disponible y una comprobación de funcionamiento.',
+            '¡Correcto! Vincule la adaptación con una responsabilidad conocida, un reemplazo disponible y una comprobación de funcionamiento.',
           mensaje_incorrecto:
-            'Revisa la adaptación del plan: cambiar el documento no basta. Necesitas comunicar las funciones y verificar la disponibilidad del apoyo.',
+            'Revise la adaptación del plan: cambiar el documento no basta. Necesita comunicar las funciones y verificar la disponibilidad del apoyo.',
         },
         {
           id: 6,
@@ -237,9 +237,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces que la intervención reduce una condición de riesgo existente, aunque se realice antes de la jornada.',
+            '¡Muy bien! Reconoce que la intervención reduce una condición de riesgo existente, aunque se realice antes de la jornada.',
           mensaje_incorrecto:
-            'Diferencia el propósito del momento: al intervenir una falla existente desarrollas mitigación. Realizarla antes de la jornada no cambia ese propósito.',
+            'Diferencie el propósito del momento: al intervenir una falla existente desarrolla mitigación. Realizarla antes de la jornada no cambia ese propósito.',
         },
         {
           id: 7,
@@ -273,9 +273,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Distingues el envío del aviso de su recepción confirmada. La coordinación necesita comprobarse mediante los mecanismos previstos.',
+            '¡Correcto! Distingue el envío del aviso de su recepción confirmada. La coordinación necesita comprobarse mediante los mecanismos previstos.',
           mensaje_incorrecto:
-            'Revisa la comunicación: enviar un mensaje no demuestra que haya sido recibido. Necesitas aplicar la confirmación o la alternativa prevista, manteniendo la protección.',
+            'Revise la comunicación: enviar un mensaje no demuestra que haya sido recibido. Necesita aplicar la confirmación o la alternativa prevista, manteniendo la protección.',
         },
         {
           id: 8,
@@ -309,9 +309,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces que la simulación de mesa permite analizar decisiones sin reproducir físicamente una situación peligrosa.',
+            '¡Muy bien! Reconoce que la simulación de mesa permite analizar decisiones sin reproducir físicamente una situación peligrosa.',
           mensaje_incorrecto:
-            'Revisa las condiciones del ejercicio: necesitas un escenario ficticio y controlado, actuaciones descritas verbalmente y posibilidad de solicitar la interrupción.',
+            'Revise las condiciones del ejercicio: necesita un escenario ficticio y controlado, actuaciones descritas verbalmente y posibilidad de solicitar la interrupción.',
         },
         {
           id: 9,
@@ -346,9 +346,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Diferencias las condiciones ficticias de las reales. El resultado de una simulación no resuelve una amenaza del territorio.',
+            '¡Correcto! Diferencia las condiciones ficticias de las reales. El resultado de una simulación no resuelve una amenaza del territorio.',
           mensaje_incorrecto:
-            'Revisa el alcance del ejercicio: comprobar una respuesta simulada no demuestra seguridad de acceso. Necesitas información actualizada sobre las condiciones reales.',
+            'Revise el alcance del ejercicio: comprobar una respuesta simulada no demuestra seguridad de acceso. Necesita información actualizada sobre las condiciones reales.',
         },
         {
           id: 10,
@@ -379,9 +379,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Distingues la ausencia de evidencia de la demostración de un incumplimiento. El resultado no verificable señala información pendiente.',
+            '¡Muy bien! Distingue la ausencia de evidencia de la demostración de un incumplimiento. El resultado no verificable señala información pendiente.',
           mensaje_incorrecto:
-            'Revisa los registros: si no tienes evidencia suficiente, el aspecto es no verificable. No puedes afirmar automáticamente que se cumplió o incumplió.',
+            'Revise los registros: si no tiene evidencia suficiente, el aspecto es no verificable. No puede afirmar automáticamente que se cumplió o incumplió.',
         },
         {
           id: 11,
@@ -414,9 +414,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Ubicas en Planear la definición de medidas, recursos, responsabilidades y criterios previos a su comprobación.',
+            '¡Correcto! Ubica en Planear la definición de medidas, recursos, responsabilidades y criterios previos a su comprobación.',
           mensaje_incorrecto:
-            'Revisa el PHVA: definir lo esperado antes de la ejecución corresponde a Planear. Todavía no has comprobado resultados de la medida.',
+            'Revise el PHVA: definir lo esperado antes de la ejecución corresponde a Planear. Todavía no ha comprobado resultados de la medida.',
         },
         {
           id: 12,
@@ -447,7 +447,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces que Hacer consiste en aplicar las disposiciones previstas y registrar las actuaciones relevantes.',
+            '¡Muy bien! Reconoce que Hacer consiste en aplicar las disposiciones previstas y registrar las actuaciones relevantes.',
           mensaje_incorrecto:
             'Diferencia ejecutar de evaluar: realizar la prueba y registrar las actuaciones corresponde a Hacer; contrastar sus resultados con criterios corresponde a Verificar.',
         },
@@ -480,9 +480,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Identificas Verificar como el contraste entre evidencias y criterios para reconocer resultados y diferencias.',
+            '¡Correcto! Identifica Verificar como el contraste entre evidencias y criterios para reconocer resultados y diferencias.',
           mensaje_incorrecto:
-            'Revisa el propósito: cuando comparas lo observado con lo esperado desarrollas Verificar, aunque la prueba se haya ejecutado previamente.',
+            'Revise el propósito: cuando compara lo observado con lo esperado desarrolla Verificar, aunque la prueba se haya ejecutado previamente.',
         },
         {
           id: 14,
@@ -515,9 +515,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces Actuar como la intervención derivada de hallazgos. Sus resultados deben comprobarse e incorporarse a la planeación.',
+            '¡Muy bien! Reconoce Actuar como la intervención derivada de hallazgos. Sus resultados deben comprobarse e incorporarse a la planeación.',
           mensaje_incorrecto:
-            'Revisa la relación con el hallazgo: ajustar y comunicar las medidas para atenderlo corresponde principalmente a Actuar, con comprobación posterior de resultados.',
+            'Revise la relación con el hallazgo: ajustar y comunicar las medidas para atenderlo corresponde principalmente a Actuar, con comprobación posterior de resultados.',
         },
         {
           id: 15,
@@ -552,9 +552,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Relacionas hechos observados con la revisión de funciones y evitas atribuir causas personales sin evidencia.',
+            '¡Correcto! Relaciona hechos observados con la revisión de funciones y evita atribuir causas personales sin evidencia.',
           mensaje_incorrecto:
-            'Sustenta el hallazgo con registros y criterios. El resultado final no elimina la dificultad, y las causas necesitan contrastarse con evidencia.',
+            'Sustente el hallazgo con registros y criterios. El resultado final no elimina la dificultad, y las causas necesitan contrastarse con evidencia.',
         },
         {
           id: 16,
@@ -589,9 +589,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Distingues resolver una situación puntual de intervenir su causa para evitar que se repita.',
+            '¡Muy bien! Distingue resolver una situación puntual de intervenir su causa para evitar que se repita.',
           mensaje_incorrecto:
-            'Revisa los propósitos: confirmar el aviso pendiente corrige la situación; definir el reemplazo ante la causa comprobada constituye una acción correctiva.',
+            'Revise los propósitos: confirmar el aviso pendiente corrige la situación; definir el reemplazo ante la causa comprobada constituye una acción correctiva.',
         },
         {
           id: 17,
@@ -622,9 +622,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoces una intervención sobre una causa potencial antes de que produzca una dificultad en ese equipo.',
+            '¡Correcto! Reconoce una intervención sobre una causa potencial antes de que produzca una dificultad en ese equipo.',
           mensaje_incorrecto:
-            'Distingue lo ocurrido de lo potencial: si intervienes anticipadamente una causa que aún no produjo la dificultad, desarrollas una acción preventiva.',
+            'Distinga lo ocurrido de lo potencial: si interviene anticipadamente una causa que aún no produjo la dificultad, desarrolla una acción preventiva.',
         },
         {
           id: 18,
@@ -655,9 +655,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Identificas una acción que optimiza una capacidad existente, sin depender de que se haya presentado una falla.',
+            '¡Muy bien! Identifica una acción que optimiza una capacidad existente, sin depender de que se haya presentado una falla.',
           mensaje_incorrecto:
-            'Revisa la finalidad: facilitar la consulta de un recurso que funciona es una oportunidad de mejora, no una corrección de una situación ocurrida.',
+            'Revise la finalidad: facilitar la consulta de un recurso que funciona es una oportunidad de mejora, no una corrección de una situación ocurrida.',
         },
         {
           id: 19,
@@ -692,9 +692,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Interpretas el resultado junto con sus límites. La evidencia favorece el ajuste probado, pero requiere seguimiento ante cambios.',
+            '¡Correcto! Interpreta el resultado junto con sus límites. La evidencia favorece el ajuste probado, pero requiere seguimiento ante cambios.',
           mensaje_incorrecto:
-            'Revisa el alcance: dos pruebas no demuestran funcionamiento en todos los escenarios ni resuelven otras amenazas. Necesitas mantener el seguimiento.',
+            'Revise el alcance: dos pruebas no demuestran funcionamiento en todos los escenarios ni resuelven otras amenazas. Necesita mantener el seguimiento.',
         },
         {
           id: 20,
@@ -729,15 +729,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Integras los elementos que permiten relacionar la evaluación con acciones y resultados verificables.',
+            '¡Muy bien! Integra los elementos que permiten relacionar la evaluación con acciones y resultados verificables.',
           mensaje_incorrecto:
-            'Revisa el informe: necesitas vincular el contexto y los criterios con evidencias, hallazgos, acciones, responsables, plazos y resultados de seguimiento.',
+            'Revise el informe: necesita vincular el contexto y los criterios con evidencias, hallazgos, acciones, responsables, plazos y resultados de seguimiento.',
         },
       ],
       mensaje_final_aprobado:
-        '¡Muy bien! Has alcanzado al menos el 70 % de respuestas correctas. Has fortalecido tus conocimientos para implementar, adaptar y evaluar el plan de contingencia. Revisa la retroalimentación y los temas que aún necesites afianzar.',
+        '¡Muy bien! Ha alcanzado al menos el 70 % de respuestas correctas. Ha fortalecido sus conocimientos para implementar, adaptar y evaluar el plan de contingencia. Revise la retroalimentación y los temas que aún necesite afianzar.',
       mensaje_final_reprobado:
-        'Continúa fortaleciendo tus conocimientos. Revisa la retroalimentación, retoma los apartados relacionados con tus respuestas incorrectas y vuelve a realizar la actividad para afianzar tus decisiones.',
+        'Continúe fortaleciendo sus conocimientos. Revise la retroalimentación, retome los apartados relacionados con sus respuestas incorrectas y vuelva a realizar la actividad para afianzar sus decisiones.',
     },
   }),
 }

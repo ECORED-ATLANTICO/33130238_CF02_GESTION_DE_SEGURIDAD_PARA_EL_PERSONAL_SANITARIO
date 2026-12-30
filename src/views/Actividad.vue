@@ -131,7 +131,7 @@ export default {
           mensaje_correcto:
             '¡Correcto! Compruebe el funcionamiento del recurso y la recepción del apoyo, en lugar de limitarse a su existencia documental.',
           mensaje_incorrecto:
-            'Distingue lo previsto de lo comprobado: necesita probar el canal y verificar que exista un responsable disponible para recibir las alertas.',
+            'Distingua lo previsto de lo comprobado: necesita probar el canal y verificar que exista un responsable disponible para recibir las alertas.',
         },
         {
           id: 4,
@@ -449,7 +449,7 @@ export default {
           mensaje_correcto:
             '¡Muy bien! Reconoce que Hacer consiste en aplicar las disposiciones previstas y registrar las actuaciones relevantes.',
           mensaje_incorrecto:
-            'Diferencia ejecutar de evaluar: realizar la prueba y registrar las actuaciones corresponde a Hacer; contrastar sus resultados con criterios corresponde a Verificar.',
+            'Diferenciar ejecutar de evaluar: realizar la prueba y registrar las actuaciones corresponde a Hacer; contrastar sus resultados con criterios corresponde a Verificar.',
         },
         {
           id: 13,

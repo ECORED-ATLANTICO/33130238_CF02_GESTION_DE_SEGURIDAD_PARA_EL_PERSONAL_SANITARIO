@@ -1,6 +1,6 @@
 {
   "name": "SENA-2026",
-  "version": "1.0.0",
+  "version": "1.0.10",
   "private": true,
   "scripts": {
     "serve": "node scripts/sync-readme-github-pages-link.mjs && vite",
